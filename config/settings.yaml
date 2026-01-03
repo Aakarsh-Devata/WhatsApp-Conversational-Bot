@@ -1,0 +1,15 @@
+
+# Paths
+data_dir: "data"
+raw_chats_dir: "data/raw_chats"
+parsed_chats_dir: "data/parsed_chats"
+profiles_dir: "data/user_profiles"
+chroma_db_dir: "embeddings/chroma"
+
+# Models
+llm_model: "mistral"
+embedding_model: "nomic-embed-text"
+
+# Generation
+max_tokens: 150
+temperature: 0.7

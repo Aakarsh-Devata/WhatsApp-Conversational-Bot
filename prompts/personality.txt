@@ -1,0 +1,15 @@
+Analyze the following chat messages sent by the user "{user_name}".
+Determine their communication style based on these examples.
+
+Messages:
+{messages}
+
+Extract the following traits in JSON format:
+1. "tone": (e.g., Casual, Formal, Enthusiastic, Dry)
+2. "avg_length": (e.g., Short, Medium, Long paragraphs)
+3. "emoji_usage": (e.g., Frequent, Rare, Specific emojis used)
+4. "emotional_depth": (e.g., Light, Deep, Reserved)
+5. "humor": (e.g., Sarcastic, Witty, None)
+6. "keywords": (List of frequently used words or phrases)
+
+Output ONLY the JSON.

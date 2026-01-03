@@ -1,0 +1,6 @@
+chromadb
+ollama
+spacy
+pyyaml
+tqdm
+python-dateutil
